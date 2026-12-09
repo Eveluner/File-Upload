@@ -12,7 +12,7 @@ import urllib.request
 from pathlib import Path, PurePosixPath
 
 
-WEBDAV_URL = os.getenv("WEBDAV_URL", "https://pan.surtr.de/dav")
+WEBDAV_URL = os.getenv("WEBDAV_URL", "https://example.com/dav")
 WEBDAV_USER = os.getenv("WEBDAV_USER", "")
 WEBDAV_PASS = os.getenv("WEBDAV_PASS", "")
 TIMEOUT = 3600
